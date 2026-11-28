@@ -273,4 +273,4 @@ export JWT_SECRET="your-secret"   # use your actual variable name
 
 # Run
 ./mvnw spring-boot:run
-```f
+```
